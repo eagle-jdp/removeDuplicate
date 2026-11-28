@@ -1,0 +1,5 @@
+# Python 3.12 compatible versions.
+# pandas is capped below 3.0: removeDuplicate.py line 60 assigns a Timedelta into a
+# float column, which pandas 2.x only warns about but pandas 3.x rejects with an error.
+pandas>=2.2.3,<3.0
+numpy>=2.0,<3.0
